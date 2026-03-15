@@ -1,0 +1,323 @@
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  
+"eCQM ID",Version,"Quality ID","Short Name",Description,Type,Teleheath
+"eCQM ID",Version,"Quality ID","Short Name",Description,Type,Teleheath
+"CMS 2",v15,134,,"Preventive care/screening: screening for clinical depression and f/u plan",eCQMs,TH
+"CMS 22",v14,317,,"Preventive care/screening: screening for high BP and f/u documented",eCQMs,
+"CMS 50",v14,374,,"Closing the referral loop: receipt of specialist report",eCQMs,TH
+"CMS 56",v14,376,,"Functional status assessment for hip replacement",eCQMs,TH
+"CMS 68",v15,130,,"Documentation of current medications in medical record",eCQMs,TH
+"CMS 69",v14,128,,"Preventive care/screening: BMI screening and f/u",eCQMs,
+"CMS 74",v15,379,,"Primary caries prevention intervention as offered by PCPs, including dentists",eCQMs,
+"CMS 75",v14,378,,"Children who have dental decay or cavities",eCQMs,
+"CMS 90",v15,377,,"Functional status assessment for complex chronic conditions",eCQMs,TH
+"CMS 117",v14,240,,"Childhood immunization status",eCQMs,TH
+"CMS 122",v14,001,,"Diabetes: hemoglobin A1c poor control",eCQMs,TH
+"CMS 124",v14,309,,"Cervical cancer screening",eCQMs,TH
+"CMS 125",v14,112,,"Breast cancer screening",eCQMs,TH
+"CMS 128",v14,009,,"Anti-depressant medication management",eCQMs,TH
+"CMS 129",v15,102,,"Prostate cancer: avoidance of overuse of bone scan for staging low risk prostate cancer patients",eCQMs,
+"CMS 130",v14,113,,"Colorectal cancer screening",eCQMs,TH
+"CMS 131",v14,117,,"Diabetes: eye exam",eCQMs,TH
+"CMS 133",v14,191,,"Cataracts: 20/40 or better visual acuity w/n 90 days following cataract surgery",eCQMs,
+"CMS 135",v14,005,,"Heart failure: ACE inhibitor or ARB therapy for LVSD",eCQMs,TH
+"CMS 136",v15,366,,"ADHD: f/u care for children prescribed ADHD medication",eCQMs,TH
+"CMS 137",v14,305,,"Initiation/engagement of alcohol/other drug dependence treatment",eCQMs,TH
+"CMS 138",v14,226,,"Preventive care/screening, tobacco use: screening/cessation intervention",eCQMs,TH
+"CMS 139",v14,318,,"Falls: screening for future fall risk",eCQMs,TH
+"CMS 142",v14,019,,"Diabetic retinopathy: communication w/ the physician managing ongoing diabetes care",eCQMs,
+"CMS 143",v14,012,,"POAG: optic nerve evaluation",eCQMs,
+"CMS 144",v14,008,,"Heart failure: beta-blocker therapy for LVSD",eCQMs,TH
+"CMS 145",v14,007,,"CAD: beta-blocker therapy - prior MI or LVEF <40%",eCQMs,TH
+"CMS 146",v14,066,,"Appropriate testing for children w/ pharyngitis",eCQMs,TH
+"CMS 149",v14,281,,"Dementia: cognitive assessment",eCQMs,TH
+"CMS 153",v14,310,,"Chlamydia screening for women",eCQMs,TH
+"CMS 154",v14,065,,"Appropriate treatment for children w/ URI",eCQMs,TH
+"CMS 155",v14,239,,"Weight assessment/counseling for nutrition/physical activity for children/adolescents",eCQMs,TH
+"CMS 156",v14,238,,"Use of high-risk medications in the elderly",eCQMs,TH
+"CMS 157",v14,143,,"Oncology: medical and radiation - pain intensity quantified",eCQMs,TH
+"CMS 159",v14,370,,"Depression remission at 12 months",eCQMs,TH
+"CMS 165",v14,236,,"Controlling high BP",eCQMs,TH
+"CMS 177",v14,382,,"Child/adolescent major depressive disorder: suicide risk assessment",eCQMs,TH
+"CMS 314",v3,338,,"HIV Viral Suppression",eCQMs,TH
+"CMS 347",v9,438,,"Statin Therapy for the Prevention and Treatment of Cardiovascular Disease",eCQMs,TH
+"CMS 349",v8,475,,"HIV Screening: Percentage of patients 15-65 years of age who have been tested for HIV",eCQMs,TH
+"CMS 645",v9,462,,"Bone density evaluation for patients with prostate cancer and receiving androgen deprivation therapy",eCQMs,TH
+"CMS 646",v6,481,,"Intravesical Bacillus-Calmette-Guerin for non-muscle invasive bladder cancer",eCQMs,
+"CMS 771",v7,476,,"International Prostate Symptom Score (IPSS) or American Urological Association-Symptom Index (AUA-SI) Change 6-12 Months After Diagnosis of Benign Prostatic Hyperplasia",eCQMs,
+"CMS 951",v4,488,,"Kidney Health Evaluation",eCQMs,
+"CMS 1056",v3,494,,"Excessive Radiation Dose or Inadequate Image Quality for Diagnostic Computed Tomography (CT) in Adults (Clinician Level)",eCQMs,
+"CMS 1188",v3,205,,"Sexually Transmitted Infection (STI) Testing for People with HIV",eCQMs,TH
+,,009,,"Anti-Depressant Medication Management",MIPS,
+,,047,,"Care Plan",MIPS,
+,,134,,"Preventive Care and Screening: Screening for Depression and Follow-Up Plan",MIPS,
+,,143,,"Oncology: Medical and Radiation - Pain Intensity Quantified",MIPS,
+,,144,,"Oncology: Medical and Radiation - Plan of Care for Pain",MIPS,
+,,305,,"Initiation and Engagement of Substance
+Use Disorder Treatment",MIPS,
+,,366,,"Follow-Up Care for Children Prescribed
+ADHD Medication (ADD)",MIPS,
+,,370,,"Depression Remission at Twelve
+Months",MIPS,
+,,382,,"Child and Adolescent Major Depressive
+Disorder (MDD): Suicide Risk Assessment",MIPS,
+,,450,,"Appropriate Treatment for Patients with Stage I (T1c) - III HER2 Positive Breast Cancer",MIPS,
+,,451,,"RAS (KRAS and NRAS) Gene Mutation Testing Performed for Patients with Metastatic Colorectal Cancer who receive Anti-epidermal Growth Factor Receptor (EGFR) Monoclonal Antibody Therapy",MIPS,
+,,452,,"Patients with Metastatic Colorectal Cancer and RAS (KRAS or NRAS) Gene Mutation Spared Treatment with Anti-epidermal Growth Factor Receptor (EGFR) Monoclonal Antibodies",MIPS,
+,,453,,"Percentage of Patients Who Died from Cancer Receiving Chemotherapy in the Last 14 Days of Life (lower score - better)",MIPS,
+,,457,,"Percentage of Patients Who Died from Cancer Admitted to Hospice for Less than 3 days (lower score - better)",MIPS,
+,,462,,"Bone Density Evaluation for Patients with Prostate Cancer and Receiving Androgen Deprivation Therapy",MIPS,
+,,468,,"Continuity of Pharmacotherapy for Opioid
+Use Disorder (OUD)",MIPS,
+,,487,,"Screening for Social Drivers of Health",MIPS,
+,,490,,"Appropriate Intervention of Immunerelated Diarrhea and/or Colitis in Patients Treated
+with Immune Checkpoint Inhibitors",MIPS,
+,,502,,"Improvement or Maintenance of Functioning for Individuals with a Mental and/or Substance Use Disorder",MIPS,
+,,503,,"Gains in Patient Activation Measure (PAM) Scores at 12 Months",MIPS,
+,,504,,"Initiation, Review, and/or Update to Suicide Safety Plan for Individuals with Suicidal Thoughts, Behavior, or Suicide Risk",MIPS,
+,,505,,"Reduction in Suicidal Ideation or Behavior Symptoms",MIPS,
+,,039,,"Screening for Osteoporosis",MIPS,
+,,050,,"Urinary Incontinence: Plan of Care for Urinary Incontinence in Women Aged 65 Years and Older",MIPS,
+,,126,,"Diabetic Foot and Ankle Care: Neuropathy Evaluation",MIPS,
+,,127,,"Diabetic Foot and Ankle Care: Ulcer Prevention â Evaluation of Footwear",MIPS,
+,,155,,"Falls: Plan of Care",MIPS,
+,,181,,"Elder Maltreatment Screen and Follow-Up Plan",MIPS,
+,,182,,"Adherence to Antipsychotic Medications For Individuals with Schizophrenia",MIPS,
+,,217,,"Follow-Up After Hospitalization for Mental Illness (FUH)",MIPS,
+,,218,,"Functional Status Change for Patients with Hip Impairments",MIPS,
+,,219,,"Opioid Therapy Follow-up Evaluation",MIPS,
+,,220,,"Documentation of Signed Opioid Treatment Agreement ",MIPS,
+,,221,,"Evaluation or Interview for Risk of Opioid Misuse",MIPS,
+,,222,,"Preventive Care and Screening: Unhealthy Alcohol Use: Screening & Brief Counseling",MIPS,
+,,282,,"Dementia: Functional Status Assessment",MIPS,
+,,283,,"Dementia Associated Behavioral and Psychiatric Symptoms Screening and Management",MIPS,
+,,286,,"Dementia: Safety Concern Screening and Follow-Up for Patients with Dementia",MIPS,
+,,288,,"Dementia: Education and Support of Caregivers for Patients with Dementia",MIPS,
+,,350,,"Total Knee or Hip Replacement: Shared Decision-Making: Trial of Conservative (Non-surgical) Therapy",MIPS,
+,,383,,"Adherence to Antipsychotic Medications For Individuals with Schizophrenia",MIPS,
+,,391,,"Follow-Up After Hospitalization for Mental Illness (FUH)",MIPS,
+,,402,,"Tobacco Use and Help with Quitting Among Adolescents",MIPS,
+,,418,,"Osteoporosis Management in Women Who Had a Fracture",MIPS,
+,,431,,"Preventive Care and Screening: Unhealthy Alcohol Use: Screening & Brief Counseling",MIPS,
+,,453,,"Percentage of patients 18-75 years of age with diabetes who had hemoglobin A1c > 9.0% during the measurement period.",MIPS,
+,,457,,"Percentage of patients who died from cancer, and admitted to hospice and spent less than 3 days there.",MIPS,
+,,478,,"Functional Status Change for Patients with Neck Impairments",MIPS,
+,,47,,"Advance Care Plan",MVP-ACC,
+"CMS 2",,134,,"Preventive Care and Screening: Screening for Depression and Follow-Up Plan",MVP-ACC,
+"CMS 157",,143,,"Oncology: Medical and Radiation - Pain Intensity Quantified",MVP-ACC,
+,,144,,"Oncology: Medical and Radiation - Plan of Care for Pain",MVP-ACC,
+,,450,,"Appropriate Treatment for Patients with Stage I (T1c) - III HER2 Positive Breast Cancer",MVP-ACC,
+,,451,,"RAS (KRAS and NRAS) Gene Mutation Testing Performed for Patients with Metastatic Colorectal Cancer who receive Anti-epidermal Growth Factor Receptor (EGFR) Monoclonal Antibody Therapy",MVP-ACC,
+,,452,,"Patients with Metastatic Colorectal Cancer and RAS (KRAS or NRAS) Gene Mutation Spared Treatment with Anti-epidermal Growth Factor Receptor (EGFR) Monoclonal Antibodies",MVP-ACC,
+,,453,,"Percentage of Patients Who Died from Cancer Receiving Chemotherapy in the Last 14 Days of Life (lower score - better)",MVP-ACC,
+,,457,,"Percentage of Patients Who Died from Cancer Admitted to Hospice for Less than 3 days (lower score - better)",MVP-ACC,
+"CMS 645",,462,,"Bone Density Evaluation for Patients with Prostate Cancer and Receiving Androgen Deprivation Therapy",MVP-ACC,
+,,487,,"Screening for Social Drivers of Health",MVP-ACC,
+,,490,,"Appropriate Intervention of Immunerelated Diarrhea and/or Colitis in Patients Treated with Immune Checkpoint Inhibitors",MVP-ACC,
+,,503,,"Gains in Patient Activation Measure (PAM) Scores at 12 Months",MVP-ACC,
+"CMS 128",,9,,"Anti-Depressant Medication Management",MVP-MHSU,
+"CMS 2",,134,,"Preventive Care and Screening: Screening for Depression and Follow-Up Plan",MVP-MHSU,
+"CMS 137",,305,,"Initiation and Engagement of Substance Use Disorder Treatment",MVP-MHSU,
+"CMS 136",,366,,"Follow-Up Care for Children Prescribed ADHD Medication (ADD)",MVP-MHSU,
+"CMS 159",,370,,"Depression Remission at Twelve Months",MVP-MHSU,
+"CMS 177",,382,,"Child and Adolescent Major Depressive Disorder (MDD): Suicide Risk Assessment",MVP-MHSU,
+,,383,,"Adherence to Antipsychotic Medications For Individuals with Schizophrenia",MVP-MHSU,
+,,468,,"Continuity of Pharmacotherapy for Opioid Use Disorder (OUD)",MVP-MHSU,
+,,487,,"Screening for Social Drivers of Health",MVP-MHSU,
+,,502,,"Improvement or Maintenance of Functioning for Individuals with a Mental and/or Substance Use Disorder",MVP-MHSU,
+,,504,,"Initiation, Review, and/or Update to Suicide Safety Plan for Individuals with Suicidal Thoughts, Behavior, or Suicide Risk",MVP-MHSU,
+,,505,,"Reduction in Suicidal Ideation or Behavior Symptoms",MVP-MHSU,
+,,155,,"Falls: Plan of Care",MVP-RM,
+,,217,,"Functional Status Change for Patients with Knee Impairments",MVP-RM,
+,,218,,"Functional Status Change for Patients with Hip Impairments",MVP-RM,
+,,219,,"Functional Status Change for Patients with Lower Leg, Foot or Ankle Impairments",MVP-RM,
+,,220,,"Functional Status Change for Patients with Low Back Impairments",MVP-RM,
+,,221,,"Functional Status Change for Patients with Shoulder Impairments",MVP-RM,
+,,222,,"Functional Status Change for Patients with Elbow, Wrist or Hand Impairments",MVP-RM,
+,,478,,"Functional Status Change for Patients with Neck Impairments",MVP-RM,
+,,487,,"Screening for Social Drivers of Health",MVP-RM,
+"CMS 71",v15,,,"Anticoagulation Therapy for Atrial Fibrillation/Flutter",Inpatient-IQR,
+"CMS 72",v14,,,"Antithrombotic Therapy By End of Hospital Day 2",Inpatient-IQR,
+"CMS 104",v14,,,"Discharged on Antithrombotic Therapy",Inpatient-IQR,
+"CMS 108",v14,,,"Venous Thromboembolism Prophylaxis",Inpatient-IQR,
+"CMS 190",v14,,,"Intensive Care Unit Venous Thromboembolism Prophylaxis",Inpatient-IQR,
+"CMS 334",v7,,,"Cesarean Birth",Inpatient-IQR,
+"CMS 506",v8,,,"Safe Use of Opioids - Concurrent Prescribing",Inpatient-IQR,
+"CMS 529",v6,,,"Core Clinical Data Elements for the Hybrid Hospital-Wide Readmission (HWR) Measure with Claims and Electronic Health Record Data (Hybrid)",Inpatient-IQR,
+"CMS 816",v5,,,"Hospital Harm - Severe Hypoglycemia",Inpatient-IQR,
+"CMS 819",v4,,,"Hospital Harm - Opioid-Related Adverse Events",Inpatient-IQR,
+"CMS 826",v3,,,"Hospital Harm - Pressure Injury (Pre-Rule 2025)",Inpatient-IQR,
+"CMS 832",v3,,,"Hospital Harm - Acute Kidney Injury (Pre-Rule 2025)",Inpatient-IQR,
+"CMS 844",v6,,,"Core Clinical Data Elements for the Hybrid Hospital-Wide (All-Condition, All-Procedure) Risk-Standardized Mortality Measure (HWM) (Hybrid)",Inpatient-IQR,
+"CMS 871",v5,,,"Hospital Harm - Severe Hyperglycemia",Inpatient-IQR,
+"CMS 986",v5,,,"Global Malnutrition Composite Score",Inpatient-IQR,
+"CMS 1028",v4,,,"Severe Obstetric Complications",Inpatient-IQR,
+"CMS 1074",v3,,,"Excessive Radiation Dose or Inadequate Image Quality for Diagnostic Computed Tomography (CT) in Adults (Facility IQR) (Pre-Rule 2025)",Inpatient-IQR,
+"CMS 9",v12,,ePC-05,"Exclusive Human Milk Feeding",Inpatient-TJC,
+"CMS 71",v15,,eSTK-3,"Anticoagulation Therapy for Atrial Fibrillation/Flutter",Inpatient-TJC,
+"CMS 72",v14,,eSTK-5,"Antithrombotic Therapy By End of Hospital Day 2",Inpatient-TJC,
+"CMS 104",v14,,eSTK-2,"Discharged on Antithrombotic Therapy",Inpatient-TJC,
+"CMS 108",v14,,eVTE-1,"Venous Thromboembolism Prophylaxis",Inpatient-TJC,
+"CMS 113",v14,,ePC-01,"Elective Delivery",Inpatient-TJC,
+"CMS 190",v14,,eVTE-2,"Intensive Care Unit Venous Thromboembolism Prophylaxis",Inpatient-TJC,
+"CMS 334",v5,,ePC-02,"Cesarean Birth",Inpatient-TJC,
+"CMS 506",v6,,eOPI-1,"Safe Use of Opioids - Concurrent Prescribing",Inpatient-TJC,
+"CMS 816",v3,,eHH-01,"Hospital Harm - Severe Hypoglycemia",Inpatient-TJC,
+"CMS 851",v4,,ePC-06,"Unexpected Complications in Term Newborns",Inpatient-TJC,
+"CMS 871",v5,,eHH-02,"Hospital Harm - Severe Hyperglycemia",Inpatient-TJC,
+"CMS 996",v6,,eOP-40,"Appropriate Treatment for ST-Segment Elevation Myocardial Infarction (STEMI) Patients in the Emergency Department (ED)",Inpatient-TJC,
+"CMS 1028",v4,,ePC-07,"Severe Obstetric Complications",Inpatient-TJC,
+"CMS 996",v6,,,"Appropriate Treatment for ST-Segment Elevation Myocardial Infarction (STEMI) Patients in the Emergency Department (ED)",Outpatient,
+"CMS 1206",v3,,,"Excessive Radiation Dose or Inadequate Image Quality for Diagnostic Computed Tomography (CT) in Adults (Facility OQR)",Outpatient,
+2,,134,CDF-BH,"Screening for Clinical Depression and Follow-Up Plan* ",CCBHC,
+68,,130,DOC,"Documentation of Current Medications in the Medical Record",CCBHC,
+69,,128,BMI-SF,"Preventive Care & Screening: Body Mass Index Screening & Follow-Up* ",CCBHC,
+136,,,ADD-BH,"Follow-Up Care for Children Prescribed ADHD Medication* ",CCBHC,
+138,,226,TSC,"Preventive Care & Screening: Tobacco Use: Screening & Cessation Intervention*",CCBHC,
+155,,n/a,WCC-BH,"Weight Assessment for Children/Adolescents: Body Mass Index Assessment for Children/Adolescents* ",CCBHC,
+159,,370,DEP-REM-12,"Depression Remission at Twelve Months* ",CCBHC,
+161,,107,SRA-A,"Adult Major Depressive Disorder (MDD): Suicide Risk Assessment*",CCBHC,
+165,,n/a,"CBP-BH ","Controlling High Blood Pressure ",CCBHC,
+177,,382,SRA-BH-C,"Child and Adolescent Major Depressive Disorder (MDD) : Suicide Risk Assessment* ",CCBHC,
+,,431,ASC,"Preventive Care & Screening: Unhealthy Alcohol Use: Screening & Brief Counseling* ",CCBHC,
+,,n/a,"FUM ","Follow-Up After Emergency Department Visit for Mental Health",CCBHC,
+,,n/a,FUA,"Follow-Up After Emergency Department Visit for Alcohol or Other Dependence",CCBHC,
+,,n/a,PCR-BH,"Plan All-Cause Readmissions Rate* ",CCBHC,
+,,n/a,SSD,"Diabetes Screening for People with Schizophrenia or Bipolar Disorder Who Are Using Antipsychotic Medications*",CCBHC,
+,,n/a,SAA-BH,"Adherence to Antipsychotic Medications for Individuals with Schizophrenia* ",CCBHC,
+,,391,FUH-BH-A,"Follow-Up After Hospitalization for Mental Illness, Adult* ",CCBHC,
+,,391,FUH-BH-C,"Follow-Up After Hospitalization for Mental Illness, Child/Adolescent* ",CCBHC,
+,,n/a,DEP-REM-6,"Depression Remission at Six Months* ",CCBHC,
+,,n/a,I-EVAL,"Time to Initial Evaluation (Percent of new consumers with initial evaluation provided within 10 business days, and mean number of days until initial evaluation for new clients)* ",CCBHC,
+"CMS 2",v13,134,,"Preventive care/screening: screening for clinical depression and f/u plan",UDS,
+"CMS 69",v12,128,,"Preventive care/screening: BMI screening and f/u",UDS,
+"CMS 117",v12,240,,"Childhood immunization status",UDS,
+"CMS 122",v12,001,,"Diabetes: hemoglobin A1c poor control",UDS,
+"CMS 124",v12,309,,"Cervical cancer screening",UDS,
+"CMS 125",v12,112,,"Breast cancer screening",UDS,
+"CMS 130",v12,113,,"Colorectal cancer screening",UDS,
+"CMS 138",v12,226,,"Preventive care/screening, tobacco use: screening/cessation intervention",UDS,
+"CMS 155",v12,239,,"Weight assessment/counseling for nutrition/physical activity for children/adolescents",UDS,
+"CMS 159",v12,370,,"Depression remission at 12 months",UDS,
+"CMS 165",v12,236,,"Controlling high BP",UDS,
+"CMS 347",v7,438,,"Statin Therapy for the Prevention and Treatment of Cardiovascular Disease",UDS,
+"CMS 349",v6,475,,"HIV Screening: Percentage of patients 15-65 years of age who have been tested for HIV",UDS,
+"CMS 1017",v2,,,"Hospital Harm - Falls with Injury",Inpatient-IQR,
+"CMS 1218",v2,,,"Hospital Harm - Postoperative Respiratory Failure",Inpatient-IQR,
+"CMS 1157",v2,340,,"HIV Annual Retention in Care",eCQMs,TH
+CMS154,14,65,,"Appropriate Treatment for Upper Respiratory Infection (URI)",MVP-ABPPS,TH
+CMS154,14,65,,"Appropriate Treatment for Upper Respiratory Infection (URI)",MVP-PTID,TH
+"CMS 50",v14,374,,"Closing the Referral Loop: Receipt of Specialist Report",MVP-COC,TH
+"CMS 50",v14,374,,"Closing the Referral Loop: Receipt of Specialist Report",MVP-OCPUC,TH
+"CMS 68",v15,130,,"Documentation of Current Medications in the Medical Record",MVP-COC,TH
+"CMS 68",v15,130,,"Documentation of Current Medications in the Medical Record",MVP-MHSU,TH
+"CMS 68",v15,130,,"Documentation of Current Medications in the Medical Record",MVP-OCKH,TH
+"CMS 68",v15,130,,"Documentation of Current Medications in the Medical Record",MVP-PTID,TH
+"CMS 69",v14,128,,"Preventive Care and Screening Body Mass Index (BMI) Screening and Follow Up Plan",MVP-PC,
+"CMS 69",v14,128,,"Preventive Care and Screening Body Mass Index (BMI) Screening and Follow Up Plan",MVP-RM,
+"CMS 117",v14,240,,"Childhood Immunization Status",MVP-COC,TH
+"CMS 117",v14,240,,"Childhood Immunization Status",MVP-PTID,TH
+"CMS 122",v14,1,,"Diabetes: Glycemic Status Assessment Greater Than 9%",MVP-OCKH,TH
+"CMS 122",v14,1,,"Diabetes: Glycemic Status Assessment Greater Than 9%",MVP-VPC,TH
+"CMS 124",v14,309,,"Cervical Cancer Screening",MVP-FWH,TH
+"CMS 125",v14,112,,"Breast Cancer Screening",MVP-FWH,TH
+"CMS 129",v15,102,,"Prostate Cancer: Avoidance of Overuse of Bone Scan for Staging Low Risk Prostate Cancer Patients",MVP-ACC,
+"CMS 131",v14,117,,"Diabetes: Eye Exam",MVP-COC,TH
+"CMS 133",v14,191,,"Cataracts: 20/40 or Better Visual Acuity within 90 Days Following Cataract Surgery",MVP-COC,
+"CMS 137",v14,305,,"Initiation and Engagement of Substance Use Disorder Treatment",MVP-VPC,TH
+"CMS 138",v14,226,,"Preventive Care and Screening: Tobacco Use: Screening and Cessation Intervention",MVP-COC,TH
+"CMS 138",v14,226,,"Preventive Care and Screening: Tobacco Use: Screening and Cessation Intervention",MVP-FWH,TH
+"CMS 138",v14,226,,"Preventive Care and Screening: Tobacco Use: Screening and Cessation Intervention",MVP-PC,TH
+"CMS 139",v14,318,,"Falls: Screening for Future Fall Risk",MVP-OCPUC,TH
+"CMS 142",v14,19,,"Diabetic Retinopathy: Communication with the Physician Managing Ongoing Diabetes Care",MVP-COC,
+"CMS 143",v14,12,,"Primary Open-Angle Glaucoma (POAG): Optic Nerve Evaluation",MVP-COC,
+"CMS 149",v14,281,,"Dementia: Cognitive Assessment",MVP-MHSU,TH
+"CMS 153",v14,310,,"Chlamydia Screening in Women","MVP-FWH ",TH
+"CMS 153",v14,310,,"Chlamydia Screening in Women",MVP-PTID,TH
+"CMS 154",v14,65,,"Appropriate Treatment for Upper Respiratory Infection (URI)",MVP-ABPPS,TH
+"CMS 154",v14,65,,"Appropriate Treatment for Upper Respiratory Infection (URI)",MVP-PTID,TH
+"CMS 156",v14,238,,"Use of High-Risk Medications in Older Adults",MVP-MHSU,TH
+"CMS 157",v14,143,,"Oncology: Medical and Radiation - Pain Intensity Quantified",MVP-ACC,TH
+"CMS 165",v14,236,,"Controlling High Blood Pressure",MVP-OCKH,TH
+"CMS 165",v14,236,,"Controlling High Blood Pressure",MVP-VPC,TH
+"CMS 314",v3,338,,"HIV Viral Suppression",MVP-PTID,TH
+"CMS 347",v9,438,,"Statin Therapy for the Prevention and Treatment of Cardiovascular Disease",MVP-VPC,TH
+"CMS 349",v8,475,,"HIV Screening",MVP-FWH,TH
+"CMS 349",v8,475,,"HIV Screening",MVP-PTID,TH
+"CMS 349",v8,475,,"HIV Screening",MVP-VPC,TH
+"CMS 506",v8,,,"Safe Use of Opioids - Concurrent Prescribing",MVP-ACC,
+"CMS 645",v9,462,,"Bone Density Evaluation for Patients with Prostate Cancer and Receiving Androgen Deprivation Therapy",MVP-ACC,TH
+"CMS 645",v9,462,,"Bone Density Evaluation for Patients with Prostate Cancer and Receiving Androgen Deprivation Therapy",MVP-OCPUC,TH
+"CMS 646",v6,481,,"Intravesical Bacillus-Calmette-Guerin for Non-Muscle Invasive Bladder Cancer",MVP-OCPUC,
+"CMS 771",v7,476,,"Urinary Symptom Score Change 6-12 Months After Diagnosis of Benign Prostatic Hyperplasia",MVP-OCPUC,
+"CMS 951",v4,488,,"Kidney Health Evaluation",MVP-OCKH,TH
+"CMS 1157",v2,340,,"HIV Annual Retention in Care",MVP-PTID,TH
+"CMS 1188",v3,205,,"Sexually Transmitted Infection (STI) Testing for People with HIV",MVP-PTID,TH
+,,39,,"Screening for Osteoporosis",MVP-FWH,TH
+,,47,,"Advance Care Plan",MVP-ACC,TH
+,,47,,"Advance Care Plan",MVP-OCKH,TH
+,,47,,"Advance Care Plan",MVP-PC,TH
+,,47,,"Advance Care Plan",MVP-VPC,TH
+,,48,,"Urinary Incontinence: Assessment of Presence or Absence of Urinary Incontinence in Women Aged 65 Years and Older",MVP-FWH,TH
+,,52,,"Chronic Obstructive Pulmonary Disease (COPD): Long-Acting Inhaled Bronchodilator Therapy",MVP-PC,
+,,116,,"Avoidance of Antibiotic Treatment in Adults With Acute Bronchitis",MVP-ABPPS,TH
+,,141,,"Primary Open-Angle Glaucoma (POAG): Reduction of Intraocular Pressure (IOP) by 20% OR Documentation of a Plan of Care",MVP-COC,
+,,144,,"Oncology: Medical and Radiation – Plan of Care for Pain",MVP-ACC,TH
+,,155,,"Falls: Plan of Care",MVP-RM,TH
+,,217,,"Functional Status Change for Patients with Knee Impairments",MVP-RM,TH
+,,218,,"Functional Status Change for Patients with Hip Impairments",MVP-RM,TH
+,,219,,"Functional Status Change for Patients with Lower Leg, Foot or Ankle Impairments",MVP-RM,TH
+,,220,,"Functional Status Change for Patients with Low Back Impairments",MVP-RM,TH
+,,221,,"Functional Status Change for Patients with Shoulder Impairments",MVP-RM,TH
+,,222,,"Functional Status Change for Patients with Elbow, Wrist or Hand Impairments",MVP-RM,TH
+,,277,,"Sleep Apnea: Severity Assessment at Initial Diagnosis",MVP-PC,TH
+,,279,,"Sleep Apnea: Assessment of Adherence to Obstructive Sleep Apnea (OSA) Therapy",MVP-PC,TH
+,,303,,"Cataracts: Improvement in Patient's Visual Function within 90 Days Following Cataract Surgery",MVP-COC,
+,,304,,"Cataracts: Patient Satisfaction within 90 Days Following Cataract Surgery",MVP-COC,
+,,331,,"Adult Sinusitis: Antibiotic Prescribed for Acute Viral Sinusitis (Overuse)",MVP-ABPPS,TH
+,,335,,"Maternity Care: Elective Delivery (Without Medical Indication) at < 39 Weeks (Overuse)",MVP-FWH,
+,,336,,"Maternity Care: Postpartum Follow-up and Care Coordination",MVP-FWH,
+,,358,,"Patient-Centered Surgical Risk Assessment and Communication",MVP-OCPUC,
+,,383,,"Adherence to Antipsychotic Medications For Individuals with Schizophrenia",MVP-MHSU,TH
+,,384,,"Adult Primary Rhegmatogenous Retinal Detachment Surgery: No Return to the Operating Room Within 90 Days of Surgery",MVP-COC,
+,,385,,"Adult Primary Rhegmatogenous Retinal Detachment Surgery: Visual Acuity Improvement Within 90 Days of Surgery",MVP-COC,
+,,389,,"Cataract Surgery: Difference Between Planned and Final Refraction",MVP-COC,
+,,398,,"Optimal Asthma Control",MVP-PC,TH
+,,400,,"One-Time Screening for Hepatitis C Virus (HCV) and Treatment Initiation",MVP-FWH,TH
+,,415,,"Emergency Medicine: Emergency Department Utilization of CT for Minor Blunt Head Trauma for Patients Aged 18 Years and Older",MVP-ABPPS,
+,,416,,"mergency Medicine: Emergency Department Utilization of CT for Minor Blunt Head Trauma for Patients Aged 2 Through 17 Years",MVP-ABPPS,
+,,422,,"Performing Cystoscopy at the Time of Hysterectomy for Pelvic Organ Prolapse to Detect Lower Urinary Tract Injury",MVP-FWH,
+,,431,,"Preventive Care and Screening: Unhealthy Alcohol Use: Screening & Brief Counseling",MVP-FWH,TH
+,,432,,"Proportion of Patients Sustaining a Bladder or Bowel Injury at the time of any Pelvic Organ Prolapse Repair",MVP-FWH,
+,,448,,"Appropriate Workup Prior to Endometrial Ablation",MVP-FWH,
+,,450,,"Appropriate Treatment for Patients with Stage I (T1c) – III HER2 Positive Breast Cancer",MVP-ACC,
+,,451,,"RAS (KRAS and NRAS) Gene Mutation Testing Performed for Patients with Metastatic Colorectal Cancer who Receive Anti-epidermal Growth Factor Receptor (EGFR) Monoclonal Antibody Therapy",MVP-ACC,
+,,453,,"Percentage of Patients Who Died from Cancer Receiving Systemic Cancer-Directed Therapy in the Last 14 Days of Life (lower score – better)",MVP-ACC,
+,,457,,"Percentage of Patients Who Died from Cancer Admitted to Hospice for Less than 3 days (lower score - better)",MVP-ACC,
+,,478,,"Functional Status Change for Patients with Neck Impairments",MVP-RM,TH
+,,487,,"Screening for Social Drivers of Health",MVP-OCPUC,
+,,487,,"Screening for Social Drivers of Health",MVP-ABPPS,TH
+,,487,,"Screening for Social Drivers of Health",MVP-ACC,TH
+,,487,,"Screening for Social Drivers of Health",MVP-COC,TH
+,,487,,"Screening for Social Drivers of Health",MVP-FWH,TH
+,,487,,"Screening for Social Drivers of Health",MVP-PC,TH
+,,490,,"Appropriate Intervention of Immunerelated Diarrhea and/or Colitis in Patients Treated with Immune Checkpoint Inhibitors",MVP-ACC,TH
+,,493,,"Adult Immunization Status",MVP-FWH,TH
+,,493,,"Adult Immunization Status",MVP-OCKH,TH
+,,493,,"Adult Immunization Status",MVP-PTID,TH
+,,493,,"Adult Immunization Status",MVP-VPC,TH
+,,495,,"Ambulatory Palliative Care Patients’ Experience of Feeling Heard and Understood",MVP-ACC,
+,,496,,"Cardiovascular Disease (CVD) Risk Assessment Measure - Proportion of Pregnant/Postpartum Patients that Receive CVD Risk Assessment with a Standardized Instrument",MVP-FWH,TH
+,,499,,"Appropriate screening and plan of care for elevated intraocular pressure following intravitreal or periocular steroid therapy",MVP-COC,
+,,500,,"Acute posterior vitreous detachment appropriate examination and follow-up",MVP-COC,
+"CMS 2",v15,134,,"Preventive Care and Screening: Screening for Depression and Follow-Up Plan",MVP-ACC,TH
+,,501,,"Acute posterior vitreous detachment and acute vitreous hemorrhage appropriate examination and follow-up",MVP-COC,
+"CMS 2",v15,134,,"Preventive Care and Screening: Screening for Depression and Follow-Up Plan",MVP-FWH,TH
+,,503,,"Gains in Patient Activation Measure (PAM) Scores at 12 Months",MVP-ACC,TH
+"CMS 2",v15,134,,"Preventive Care and Screening: Screening for Depression and Follow-Up Plan",MVP-PTID,TH
+,,503,,"Gains in Patient Activation Measure (PAM) Scores at 12 Months",MVP-COC,TH
+"CMS 2",v15,134,,"Preventive Care and Screening: Screening for Depression and Follow-Up Plan",MVP-RM,TH
+,,503,,"Gains in Patient Activation Measure (PAM) Scores at 12 Months",MVP-OCKH,TH
+"CMS 2",v15,134,,"Preventive Care and Screening: Screening for Depression and Follow-Up Plan",MVP-VPC,TH
+,,503,,"Gains in Patient Activation Measure (PAM) Scores at 12 Months",MVP-OCPUC,TH
+,,503,,"Gains in Patient Activation Measure (PAM) Scores at 12 Months",MVP-PC,TH
+,,507,,"Positive PD-L1 Biomarker Expression Test Result Prior to First-Line Immune Checkpoint Inhibitor Therapy",MVP-ACC,
